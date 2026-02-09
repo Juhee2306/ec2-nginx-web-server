@@ -21,12 +21,12 @@ User Browser
 → HTML Response
 
 ## Key Steps Performed
-- Launched EC2 instance with Amazon Linux
-- Connected via SSH using key-based authentication
-- Installed and managed Nginx using systemctl
-- Configured security group to allow HTTP (port 80)
-- Debugged Nginx startup failure caused by Docker occupying port 80
-- Resolved port conflict and successfully served content publicly
+- Launched EC2 instance with Amazon Linux.
+- Connected via SSH using key-based authentication.
+- Installed and managed Nginx using systemctl.
+- Configured security group to allow HTTP. (port 80)
+- Debugged Nginx startup failure caused by Docker occupying port 80.
+- Resolved port conflict and successfully served content publicly.
 
 ## Real-World Issue Faced
 Nginx failed to start due to port 80 already being in use by a Docker container

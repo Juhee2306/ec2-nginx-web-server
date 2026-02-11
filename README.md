@@ -40,6 +40,8 @@ and fixed by stopping the conflicting container.
 - Linux service management using systemd
 - Importance of ports and process ownership
 - Reading logs instead of reinstalling blindly
+- Debugging via logs and system tools instead of reinstalling blindly
+- How cloud networking (security groups + services) affects application reachability
 
 ## Outcome
 Successfully deployed a public Nginx web server on EC2 and gained hands-on
